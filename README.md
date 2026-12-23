@@ -1,6 +1,6 @@
 # Hi there
 
-I am a photographer and novelist, and a member of the China Writers Association.
+I am a photographer and novelist, and a member of [the China Writers Association](https://trailruin.github.io/).
 
 ## About
 
